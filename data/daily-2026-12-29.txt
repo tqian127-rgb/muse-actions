@@ -1,0 +1,59 @@
+Daily topics 2026-12-29 (Asia/Shanghai)
+
+## 赚钱方法
+### make money ai
+- XiaomingX/ai-money-maker-handbook | stars: 14150 | https://github.com/XiaomingX/ai-money-maker-handbook
+- garylab/MakeMoneyWithAI | stars: 1391 | https://github.com/garylab/MakeMoneyWithAI
+- worldliberty/agentpay-sdk | stars: 426 | https://github.com/worldliberty/agentpay-sdk
+- jaredrhod/ai-marketing-skills | stars: 323 | https://github.com/jaredrhod/ai-marketing-skills
+- nicepkg/auto-company | stars: 215 | https://github.com/nicepkg/auto-company
+
+### 闲鱼赚钱
+- Dujltqzv/Some-Many-Books | stars: 28013 | https://github.com/Dujltqzv/Some-Many-Books
+- pxvr-official/1 | stars: 601 | https://github.com/pxvr-official/1
+- badaozhai/fishmoney | stars: 8 | https://github.com/badaozhai/fishmoney
+- lwy907919-a11y/sell-on-xianyu | stars: 0 | https://github.com/lwy907919-a11y/sell-on-xianyu
+- ccccc12345-12345/- | stars: 0 | https://github.com/ccccc12345-12345/-
+
+### 副业赚钱
+- Dujltqzv/Some-Many-Books | stars: 28013 | https://github.com/Dujltqzv/Some-Many-Books
+- bleedline/aimoneyhunter | stars: 18516 | https://github.com/bleedline/aimoneyhunter
+- XiaomingX/ai-money-maker-handbook | stars: 14150 | https://github.com/XiaomingX/ai-money-maker-handbook
+- CodingDocs/programmer-sideline | stars: 955 | https://github.com/CodingDocs/programmer-sideline
+- Don-Jimmy/kongshoudao-fangdai | stars: 672 | https://github.com/Don-Jimmy/kongshoudao-fangdai
+
+### side hustle ai
+- bleedline/aimoneyhunter | stars: 18516 | https://github.com/bleedline/aimoneyhunter
+- XiaomingX/ai-money-maker-handbook | stars: 14150 | https://github.com/XiaomingX/ai-money-maker-handbook
+- youngkaherbert96-ship-it/coregold-usdt-vcc-beginner-guide-instant-cloud-saas-app-payments | stars: 73 | https://github.com/youngkaherbert96-ship-it/coregold-usdt-vcc-beginner-guide-instant-cloud-saas-app-payments
+- wilingna/ai-side-hustle | stars: 6 | https://github.com/wilingna/ai-side-hustle
+- muzhi-888/ai-side-hustle-2026 | stars: 4 | https://github.com/muzhi-888/ai-side-hustle-2026
+
+### passive income ai
+- PacktPublishing/How-to-Use-ChatGPT-and-Generative-AI-for-Passive-Income | stars: 37 | https://github.com/PacktPublishing/How-to-Use-ChatGPT-and-Generative-AI-for-Passive-Income
+- LogicLegendX/ChatGPT-AI-Crypto-Trading-Bot | stars: 18 | https://github.com/LogicLegendX/ChatGPT-AI-Crypto-Trading-Bot
+- chre3/adsense | stars: 7 | https://github.com/chre3/adsense
+- thandavank/passive-income | stars: 5 | https://github.com/thandavank/passive-income
+- chre3/ga4 | stars: 5 | https://github.com/chre3/ga4
+
+## 小红书涨粉
+### xiaohongshu
+- Panniantong/Agent-Reach | stars: 129515 | https://github.com/Panniantong/Agent-Reach
+- yikart/AiToEarn | stars: 31373 | https://github.com/yikart/AiToEarn
+- zhouxiaoka/autoclip | stars: 25607 | https://github.com/zhouxiaoka/autoclip
+- putyy/res-downloader | stars: 22080 | https://github.com/putyy/res-downloader
+- xpzouying/xiaohongshu-mcp | stars: 18105 | https://github.com/xpzouying/xiaohongshu-mcp
+
+### 小红书涨粉
+- Dujltqzv/Some-Many-Books | stars: 28013 | https://github.com/Dujltqzv/Some-Many-Books
+- cirosantilli/cirosantilli | stars: 344 | https://github.com/cirosantilli/cirosantilli
+- 864536370dhy-png/xhs-account-diagnosis-skill | stars: 14 | https://github.com/864536370dhy-png/xhs-account-diagnosis-skill
+- xdx888999/xdxlab-viral-cards | stars: 11 | https://github.com/xdx888999/xdxlab-viral-cards
+- SterlingChiang/creator-growth-system | stars: 4 | https://github.com/SterlingChiang/creator-growth-system
+
+### xiaohongshu growth
+- (search failed: HTTP Error 403: rate limit exceeded)
+
+## Muse技能
+### muse skill
+- (search failed: HTTP Error 403: rate limit exceeded)
