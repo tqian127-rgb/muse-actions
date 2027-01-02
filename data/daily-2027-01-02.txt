@@ -1,0 +1,67 @@
+Daily topics 2027-01-02 (Asia/Shanghai)
+
+## 赚钱方法
+### make money ai
+- XiaomingX/ai-money-maker-handbook | stars: 14247 | https://github.com/XiaomingX/ai-money-maker-handbook
+- garylab/MakeMoneyWithAI | stars: 1398 | https://github.com/garylab/MakeMoneyWithAI
+- worldliberty/agentpay-sdk | stars: 426 | https://github.com/worldliberty/agentpay-sdk
+- jaredrhod/ai-marketing-skills | stars: 324 | https://github.com/jaredrhod/ai-marketing-skills
+- nicepkg/auto-company | stars: 215 | https://github.com/nicepkg/auto-company
+
+### 闲鱼赚钱
+- Dujltqzv/Some-Many-Books | stars: 28160 | https://github.com/Dujltqzv/Some-Many-Books
+- pxvr-official/1 | stars: 605 | https://github.com/pxvr-official/1
+- badaozhai/fishmoney | stars: 8 | https://github.com/badaozhai/fishmoney
+- lwy907919-a11y/sell-on-xianyu | stars: 0 | https://github.com/lwy907919-a11y/sell-on-xianyu
+- ccccc12345-12345/- | stars: 0 | https://github.com/ccccc12345-12345/-
+
+### 副业赚钱
+- Dujltqzv/Some-Many-Books | stars: 28160 | https://github.com/Dujltqzv/Some-Many-Books
+- bleedline/aimoneyhunter | stars: 18524 | https://github.com/bleedline/aimoneyhunter
+- XiaomingX/ai-money-maker-handbook | stars: 14247 | https://github.com/XiaomingX/ai-money-maker-handbook
+- CodingDocs/programmer-sideline | stars: 956 | https://github.com/CodingDocs/programmer-sideline
+- Don-Jimmy/kongshoudao-fangdai | stars: 672 | https://github.com/Don-Jimmy/kongshoudao-fangdai
+
+### side hustle ai
+- bleedline/aimoneyhunter | stars: 18524 | https://github.com/bleedline/aimoneyhunter
+- XiaomingX/ai-money-maker-handbook | stars: 14247 | https://github.com/XiaomingX/ai-money-maker-handbook
+- youngkaherbert96-ship-it/coregold-usdt-vcc-beginner-guide-instant-cloud-saas-app-payments | stars: 74 | https://github.com/youngkaherbert96-ship-it/coregold-usdt-vcc-beginner-guide-instant-cloud-saas-app-payments
+- pervalonmistario/Remote-Jobs-Side-Hustles | stars: 9 | https://github.com/pervalonmistario/Remote-Jobs-Side-Hustles
+- wilingna/ai-side-hustle | stars: 6 | https://github.com/wilingna/ai-side-hustle
+
+### passive income ai
+- PacktPublishing/How-to-Use-ChatGPT-and-Generative-AI-for-Passive-Income | stars: 37 | https://github.com/PacktPublishing/How-to-Use-ChatGPT-and-Generative-AI-for-Passive-Income
+- LogicLegendX/ChatGPT-AI-Crypto-Trading-Bot | stars: 18 | https://github.com/LogicLegendX/ChatGPT-AI-Crypto-Trading-Bot
+- chre3/adsense | stars: 7 | https://github.com/chre3/adsense
+- thandavank/passive-income | stars: 5 | https://github.com/thandavank/passive-income
+- chre3/ga4 | stars: 5 | https://github.com/chre3/ga4
+
+## 小红书涨粉
+### xiaohongshu
+- Panniantong/Agent-Reach | stars: 132277 | https://github.com/Panniantong/Agent-Reach
+- yikart/AiToEarn | stars: 31504 | https://github.com/yikart/AiToEarn
+- zhouxiaoka/autoclip | stars: 25863 | https://github.com/zhouxiaoka/autoclip
+- putyy/res-downloader | stars: 22111 | https://github.com/putyy/res-downloader
+- xpzouying/xiaohongshu-mcp | stars: 18169 | https://github.com/xpzouying/xiaohongshu-mcp
+
+### 小红书涨粉
+- Dujltqzv/Some-Many-Books | stars: 28160 | https://github.com/Dujltqzv/Some-Many-Books
+- cirosantilli/cirosantilli | stars: 345 | https://github.com/cirosantilli/cirosantilli
+- 864536370dhy-png/xhs-account-diagnosis-skill | stars: 14 | https://github.com/864536370dhy-png/xhs-account-diagnosis-skill
+- xdx888999/xdxlab-viral-cards | stars: 11 | https://github.com/xdx888999/xdxlab-viral-cards
+- SterlingChiang/creator-growth-system | stars: 4 | https://github.com/SterlingChiang/creator-growth-system
+
+### xiaohongshu growth
+- tsingyuai/growth-lab | stars: 1925 | https://github.com/tsingyuai/growth-lab
+- Pluviobyte/saas-growth-agents | stars: 605 | https://github.com/Pluviobyte/saas-growth-agents
+- 864536370dhy-png/xhs-account-diagnosis-skill | stars: 14 | https://github.com/864536370dhy-png/xhs-account-diagnosis-skill
+- zdrjson/xhs-growth-skill | stars: 8 | https://github.com/zdrjson/xhs-growth-skill
+- ShenyuanNext/wepr-growth-skills | stars: 7 | https://github.com/ShenyuanNext/wepr-growth-skills
+
+## Muse技能
+### muse skill
+- andrew-babo/muse4ai | stars: 2995 | https://github.com/andrew-babo/muse4ai
+- zhenbai123/GPT-code-video-skills | stars: 2072 | https://github.com/zhenbai123/GPT-code-video-skills
+- jasonbitsmith/muse-skills | stars: 1881 | https://github.com/jasonbitsmith/muse-skills
+- aicodedecode/awesome-muse-skills | stars: 1382 | https://github.com/aicodedecode/awesome-muse-skills
+- masonmosen/muse-video-prompt-skill | stars: 1334 | https://github.com/masonmosen/muse-video-prompt-skill
